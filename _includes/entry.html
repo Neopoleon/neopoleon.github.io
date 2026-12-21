@@ -1,0 +1,28 @@
+{% assign p = include.post %}
+{% assign link = p.website | default: p.arxiv | default: p.paper | default: p.blog %}
+{% assign ext = p.image | split: "." | last %}
+<div class="row">
+  {% if ext == "mp4" %}
+  <video class="thumb" src="{{ site.baseurl }}/tn{{ p.image }}" autoplay loop muted playsinline></video>
+  {% else %}
+  <img class="thumb" src="{{ site.baseurl }}/tn{{ p.image }}" alt="project image">
+  {% endif %}
+  <div class="text">
+    <h3>{% if link %}<a href="{{ link }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+    <p class="authors">{{ p.authors }}</p>
+    <p class="venue">{{ p.venue }}</p>
+    <p class="links">
+      {% assign sep = "" %}
+      {% if p.website %}{{ sep }}<a href="{{ p.website }}">project page</a>{% assign sep = " &middot; " %}{% endif %}
+      {% if p.arxiv %}{{ sep }}<a href="{{ p.arxiv }}">paper</a>{% assign sep = " &middot; " %}{% endif %}
+      {% if p.paper %}{{ sep }}<a href="{{ p.paper }}">paper</a>{% assign sep = " &middot; " %}{% endif %}
+      {% if p.blog %}{{ sep }}<a href="{{ p.blog }}">blog post</a>{% assign sep = " &middot; " %}{% endif %}
+      {% if p.code %}{{ sep }}<a href="{{ p.code }}">code</a>{% assign sep = " &middot; " %}{% endif %}
+      {% if p.video %}{{ sep }}<a href="{{ p.video }}">video</a>{% assign sep = " &middot; " %}{% endif %}
+      {% if p.youtube %}{{ sep }}<a href="{{ p.youtube }}">youtube</a>{% assign sep = " &middot; " %}{% endif %}
+      {% if p.poster %}{{ sep }}<a href="{{ p.poster }}">poster</a>{% assign sep = " &middot; " %}{% endif %}
+      {% if p.slides %}{{ sep }}<a href="{{ p.slides }}">slides</a>{% endif %}
+    </p>
+    <div class="desc">{{ p.excerpt }}</div>
+  </div>
+</div>

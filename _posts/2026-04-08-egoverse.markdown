@@ -1,0 +1,12 @@
+---
+layout: post
+title:  "EgoVerse: An Egocentric Human Dataset for Robot Learning from Around the World"
+date:   2026-04-08 00:00:00 +00:00
+image: /images/egoverse.png
+categories: research
+authors: "Ryan Punamiya, Simar Kareer, Zeyi Liu, ..., <strong>Jeff Liu</strong>, ..., Shuran Song, Judy Hoffman, Danfei Xu"
+venue: "arXiv 2026"
+arxiv: https://arxiv.org/abs/2604.07607
+website: https://egoverse.ai/
+---
+EgoVerse is a collaborative platform and dataset for learning robot policies from egocentric human data, with 1,362 hours of demonstrations across 1,965 tasks and 240 scenes. In a transfer study replicated across labs and robot embodiments, we show that more human data generally improves robot policies when it is aligned with the robot's learning objectives.

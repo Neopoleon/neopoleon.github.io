@@ -1,0 +1,12 @@
+---
+layout: post
+title:  "Classifying Small RNAs via Structure-Aware Graph Neural Networks"
+date:   2025-12-12 00:00:00 +00:00
+image: /images/rna-gnn.png
+categories: project
+authors: "<strong>Jeff Liu</strong>*, Lucas Sosnick*, Eli Meyers* (* equal contribution)"
+venue: "Stanford CS224W Final Project"
+blog: https://medium.com/stanford-cs224w/classifying-small-rnas-via-structure-aware-graph-neural-networks-45998ca3de61
+code: https://github.com/Neopoleon/ribozyme
+---
+A graph neural network framework that classifies small RNAs by function from their sequence and secondary structure, with each RNA represented as a graph of nucleotides connected by backbone and base-pair edges. Comparing GCN, GAT and GIN on about 20,000 RNAs across 19 classes, we find that GIN performs best at 91.8% test accuracy, against 72.5% for its sequence-only baseline and 81.4% for a sequence transformer.

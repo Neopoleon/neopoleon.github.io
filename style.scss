@@ -1,105 +1,129 @@
 ---
 ---
 
-//
-// IMPORTS
-//
+$sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+$mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+$ink: #222;
+$muted: #6f6f6f;
+$accent: #1f5fd1;
 
-//@import "reset";
-//@import "variables";
-// Syntax highlighting @import is at the bottom of this file
+body {
+  margin: 0;
+  color: $ink;
+  font-family: $sans;
+  font-size: 14.5px;
+  line-height: 1.32;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
 
-/**************/
-/* BASE RULES */
-/**************/
 a {
-  color: #1772d0;
+  color: $accent;
   text-decoration: none;
 }
 
 a:focus,
 a:hover {
-  color: #f09228;
-  text-decoration: none;
-}
-
-body,
-td,
-th,
-tr,
-p,
-a {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px;
-  font-display: auto;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 strong {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px;
-  font-display: auto;
+  font-weight: 600;
 }
 
-h2 {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 22px;
-  font-display: auto;
-  font-weight: normal;
-  padding: 0px;
-  margin: 0px;
-  display:inline; 
+p {
+  margin: 0 0 12px 0;
 }
 
-h3 {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px;
-  font-weight: 700;
-  font-display: auto;
-  padding: 0px;
-  margin: 0px;
-  display:inline; 
+.page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 18px 20px 48px 20px;
 }
 
+/* Name */
 h1 {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  margin: 0 0 18px 0;
+  font-family: $mono;
   font-size: 32px;
-  font-weight: normal;
-  font-display: auto;
+  font-weight: 500;
+  letter-spacing: -0.02em;
   text-align: center;
-  padding: 0px;
-  margin-block-start: 14px;
-  margin-block-end: 14px;
-  margin-left: 0px;
-  margin-right: 0px;
-
 }
 
-.one {
+/* Section heading */
+h2 {
+  margin: 52px 0 16px 0;
+  font-family: $mono;
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+/* Entry title */
+h3 {
+  margin: -2px 0 0 0;
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.32;
+}
+
+/* Picture or video on the left, text on the right */
+.row {
+  display: flex;
+  gap: 40px;
+  margin: 28px 0 44px 0;
+}
+
+.thumb {
   width: 160px;
-  height: 160px;
-  position: relative;
+  flex: none;
+  align-self: flex-start;
+  border-radius: 8px;
 }
 
-.two {
-  width: 160px;
-  height: 160px;
-  position: absolute;
-  transition: opacity .2s ease-in-out;
-  -moz-transition: opacity .2s ease-in-out;
-  -webkit-transition: opacity .2s ease-in-out;
+.text {
+  flex: 1;
+  min-width: 0;
 }
 
-.fade {
-  transition: opacity .2s ease-in-out;
-  -moz-transition: opacity .2s ease-in-out;
-  -webkit-transition: opacity .2s ease-in-out;
+.authors {
+  margin: 0;
 }
 
-span.highlight {
-  background-color: #ffffd0;
+.venue {
+  margin: 1px 0 0 0;
+  color: $muted;
+  font-family: $mono;
+  font-size: 12.5px;
 }
 
-// Settled on moving the import of syntax highlighting to the bottom of the CSS
-// ... Otherwise it really bloats up the top of the CSS file and makes it difficult to find the start
-//@import "highlights";
-//@import "svg-icons";
+.links {
+  margin: 1px 0 0 0;
+  color: #aaa;
+  font-family: $mono;
+  font-size: 12.5px;
+}
+
+.text > .links:last-child {
+  margin-top: 14px;
+}
+
+.desc p {
+  margin: 12px 0 0 0;
+}
+
+.credit {
+  margin: 56px 0 0 0;
+  color: $muted;
+  font-size: 12.5px;
+  text-align: center;
+}
+
+@media screen and (max-width: 600px) {
+  .row {
+    flex-direction: column;
+    gap: 14px;
+  }
+}

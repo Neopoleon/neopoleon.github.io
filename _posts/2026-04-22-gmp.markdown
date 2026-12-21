@@ -1,0 +1,12 @@
+---
+layout: post
+title:  "Gated Memory Policy"
+date:   2026-04-22 00:00:00 +00:00
+image: /images/ours_high_friction.mp4
+categories: research
+authors: "Yihuai Gao, <strong>Jinyun Liu</strong>, Shuang Li, Shuran Song"
+venue: "CoRL 2026"
+arxiv: https://arxiv.org/abs/2604.18933
+website: https://gated-memory-policy.github.io/
+---
+A visuomotor policy that learns when to recall memory and what to recall. On non-Markovian manipulation tasks it improves the average success rate by 30.1% over long-history baselines, while staying competitive on Markovian tasks.
