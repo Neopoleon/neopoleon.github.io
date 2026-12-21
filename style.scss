@@ -11,8 +11,8 @@ body {
   margin: 0;
   color: $ink;
   font-family: $sans;
-  font-size: 14.5px;
-  line-height: 1.32;
+  font-size: 15px;
+  line-height: 1.4;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -37,7 +37,7 @@ p {
 }
 
 .page {
-  max-width: 760px;
+  max-width: 900px;
   margin: 0 auto;
   padding: 18px 20px 48px 20px;
 }
@@ -63,23 +63,29 @@ h2 {
 
 /* Entry title */
 h3 {
-  margin: -2px 0 0 0;
-  font-size: 14.5px;
+  margin: 0 0 1px 0;
+  font-size: 15.5px;
   font-weight: 600;
-  line-height: 1.32;
+  line-height: 1.35;
 }
 
 /* Picture or video on the left, text on the right */
 .row {
   display: flex;
+  align-items: center;
   gap: 40px;
-  margin: 28px 0 44px 0;
+  margin: 28px 0 48px 0;
+}
+
+.avatar {
+  width: 200px;
+  flex: none;
+  border-radius: 8px;
 }
 
 .thumb {
-  width: 160px;
+  width: 320px;
   flex: none;
-  align-self: flex-start;
   border-radius: 8px;
 }
 
@@ -96,14 +102,14 @@ h3 {
   margin: 1px 0 0 0;
   color: $muted;
   font-family: $mono;
-  font-size: 12.5px;
+  font-size: 13px;
 }
 
 .links {
   margin: 1px 0 0 0;
   color: #aaa;
   font-family: $mono;
-  font-size: 12.5px;
+  font-size: 13px;
 }
 
 .text > .links:last-child {
@@ -121,9 +127,15 @@ h3 {
   text-align: center;
 }
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 700px) {
   .row {
     flex-direction: column;
+    align-items: flex-start;
     gap: 14px;
+  }
+
+  .thumb {
+    width: 100%;
+    max-width: 320px;
   }
 }
