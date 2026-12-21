@@ -1,18 +1,11 @@
-# Build caches
-scripts/.mezz/
-
-# Claude Code session state
-.claude/
-
-# OS junk
+_site
 .DS_Store
-Thumbs.db
-
-# Python caches
-__pycache__/
-*.py[cod]
-*.egg-info/
-
-# Editor swap files
-*.swp
-*~
+.jekyll
+.jekyll-metadata
+.bundle
+.sass-cache
+Gemfile
+Gemfile.lock
+node_modules
+package.json
+favicon.ico
